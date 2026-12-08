@@ -1,0 +1,40 @@
+{
+    "title": "EZToGether: County Health and Socioeconomic Data",
+    "description": "A combined dataset exploring the relationship between income, poverty, grocery store availability, diabetes, and obesity.",
+    "creators": [
+      "Grace",
+      "Timothy",
+      "Eshan",
+      "Zahi"
+    ],
+    "sources": [
+      {
+        "name": "CDC PLACES",
+        "year": 2022,
+        "url": "https://data.cdc.gov/resource/fu4u-a9bh.csv"
+      },
+      {
+        "name": "American Community Survey",
+        "year": "2018-2022",
+        "url": "https://api.census.gov/data/2022/acs/acs5"
+      },
+      {
+        "name": "USDA Food Environment Atlas",
+        "year": 2016,
+        "url": "https://www.ers.usda.gov/data-products/food-environment-atlas"
+      }
+    ],
+    "coverage": {
+      "location": "United States, excluding Connecticut and US territories",
+      "counties": 3135,
+      "columns": 17
+    },
+    "provenance": "Data was cleaned separately and merged using county FIPS codes.",
+    "distributions": [
+      {
+        "file": "data/processed/county_merged.csv",
+        "format": "CSV"
+      }
+    ],
+    "reuse_terms": "This dataset combines publicly available data from the CDC, U.S. Census Bureau, and USDA. Users should credit the original sources and follow their applicable reuse policies."
+  }
