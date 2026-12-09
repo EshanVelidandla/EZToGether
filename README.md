@@ -287,6 +287,8 @@ Repository layout
 
 I wrote [acs.py](scripts/acs.py), which pulls income and poverty counts, counts annotation codes, converts negatives to NaN, builds five-character FIPS and computes poverty rates. I also created the repository and wrote the proposal's data lifecycle and timeline sections. During the first fresh-clone test on Windows, I found and fixed two reproducibility problems: Git was rewriting line endings in the raw data, so I added a [.gitattributes](.gitattributes) rule to keep those files byte for byte, and the Census API had started requiring a key, so acs.py now reads one from CENSUS_API_KEY without saving it. For the final submission, I checked each source's reuse terms and documented them, along with access and attribution, in [docs/data_sources.md](docs/data_sources.md). I then ran the final fresh-clone test and recorded the results in [docs/reproducibility.md](docs/reproducibility.md).
 
+I used Claude (Anthropic) to help me research each source's licensing and reuse terms, and to review my drafts of docs/data_sources.md and docs/reproducibility.md for errors. I made sure to check each license claim against the source wibsites and ran all workflows myself. 
+
 ### Zahi Rahman
 
 I set up the repository scaffold ([utils.py](scripts/utils.py), [merge.py](scripts/merge.py) and [run_all.sh](run_all.sh)), ran the merge and reviewed the post-merge checks. When the first Atlas script broke the merge, I replaced it and reran the merge, and produced the first figures with [plot.py](scripts/plot.py). For this final submission I recorded the package versions in [requirements-lock.txt](requirements-lock.txt), and then wrote most of this README.
