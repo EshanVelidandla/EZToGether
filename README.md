@@ -281,7 +281,7 @@ Repository layout
 
 
 ### Grace
-
+I explored the Atlas zip, counted real values for each GROCPTH year and applied the 90% rule. I also wrote [atlas.py](scripts/atlas.py), which reads the county file straight from the zip, runs nine pre-checks and converts -9999 and -8888 to NaN. I also wrote [plot.py](scripts/plot.py) and reviewed each figure.
 
 ### Eshan Velidandla
 
