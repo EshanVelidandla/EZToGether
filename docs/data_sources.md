@@ -72,4 +72,4 @@ Expected values:
 | `acs5_2022_county.json` | `45a9688df7b8c6640a6e61bebfadab5f0df7224f2f342d2ab2a4ddec1ab64ad2` |
 | `food_environment_atlas_csv.zip` | `beedccf049f81036143527a59f6160ef52fa716cc6e8bc1605036d8abab12c3d` |
 
-Source data may be revised after our access date. A re-download that does not match these checksums is a different version, and its results may differ from the ones reported here.
+Source data may be revised after our access date. A re-download that does not match these checksums is considered a different version, its results may differ from the ones reported here.

@@ -294,10 +294,6 @@ I set up the repository scaffold ([utils.py](scripts/utils.py), [merge.py](scrip
 ## Use of AI tools
 
 We used AI tools to research the topic, find relevant datasets, understand their context, and help with programming syntax and ideas for structuring the repository. We reviewed all AI-assisted work, ran the code ourselves, and checked every reported number against our own outputs.
-
-For my part (Eshan), I used Claude (Anthropic) to research each source's licensing and reuse terms, to draft [docs/data_sources.md](docs/data_sources.md) and [docs/reproducibility.md](docs/reproducibility.md), and to help run and diagnose the fresh-clone test. I checked each license claim against the source websites and confirmed the test results by running the workflow myself.
-
-
 ## License
 
 Our code is released under the license in [LICENSE](LICENSE). The data are not covered by that license. CDC PLACES is public domain, ACS data are a U.S. Government work used under the Census Data API Terms of Service, and the Food Environment Atlas is listed under CC BY 4.0. Anyone reusing our raw or derived data should cite all three sources below.
