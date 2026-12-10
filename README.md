@@ -278,7 +278,7 @@ Repository layout
 ## Contributions
 
 ### Timothy George
-
+I wrote places.py to pull and clean the CDC PLACES data for diabetes and obesity. I ran six quality checks before the merge to make sure the data was ready to use. I also wrote summarize.py, which calculates summary statistics and Spearman correlations and puts together the 38 data quality checks. For the final submission, I wrote docs/analysis.md, where I went through our results, explained how they related to our research questions, and talked about some limitations of our data.
 
 ### Grace
 I explored the Atlas zip, counted real values for each GROCPTH year and applied the 90% rule. I also wrote [atlas.py](scripts/atlas.py), which reads the county file straight from the zip, runs nine pre-checks and converts -9999 and -8888 to NaN. I also wrote [plot.py](scripts/plot.py) and reviewed each figure.
@@ -296,6 +296,7 @@ I set up the repository scaffold ([utils.py](scripts/utils.py), [merge.py](scrip
 ## Use of AI tools
 
 We used AI tools to research the topic, find relevant datasets, understand their context, and help with programming syntax and ideas for structuring the repository. We reviewed all AI-assisted work, ran the code ourselves, and checked every reported number against our own outputs.
+
 ## License
 
 Our code is released under the license in [LICENSE](LICENSE). The data are not covered by that license. CDC PLACES is public domain, ACS data are a U.S. Government work used under the Census Data API Terms of Service, and the Food Environment Atlas is listed under CC BY 4.0. Anyone reusing our raw or derived data should cite all three sources below.
