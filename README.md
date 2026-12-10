@@ -280,7 +280,7 @@ Repository layout
 ### Timothy George
 I wrote places.py to pull and clean the CDC PLACES data for diabetes and obesity. I ran six quality checks before the merge to make sure the data was ready to use. I also wrote summarize.py, which calculates summary statistics and Spearman correlations and puts together the 38 data quality checks. For the final submission, I wrote docs/analysis.md, where I went through our results, explained how they related to our research questions, and talked about some limitations of our data.
 
-### Grace
+### Grace Devathala
 I explored the Atlas zip, counted real values for each GROCPTH year and applied the 90% rule. I also wrote [atlas.py](scripts/atlas.py), which reads the county file straight from the zip, runs nine pre-checks and converts -9999 and -8888 to NaN. I also wrote [plot.py](scripts/plot.py) and reviewed each figure.
 
 ### Eshan Velidandla
