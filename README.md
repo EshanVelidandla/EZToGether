@@ -5,7 +5,7 @@ IS 477 Data Management, Fall 2026, University of Illinois Urbana-Champaign.
 ## Contributors
 
 - Timothy George
-- Grace
+- Grace Devathala
 - Eshan Velidandla
 - Zahi Rahman
 
